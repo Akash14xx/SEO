@@ -1,0 +1,273 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-500 text-gray-100 antialiased;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-300;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary-500/30 rounded-full hover:bg-primary-500/50 transition-colors;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+    box-shadow: 0 8px 32px 0 rgba(0, 255, 255, 0.1);
+  }
+
+  .neon-glow {
+    @apply relative;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+  }
+
+  .neon-glow:hover {
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.6);
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent;
+  }
+
+  .particle-bg {
+    @apply relative overflow-hidden;
+    background: linear-gradient(135deg, #050505 0%, #0a0f1f 100%);
+  }
+
+  .particle-bg::before {
+    content: '';
+    @apply absolute inset-0 opacity-30;
+    background-image: radial-gradient(circle at 20px 20px, rgba(0, 255, 255, 0.1) 2px, transparent 2px);
+    background-size: 40px 40px;
+  }
+
+  .mesh-bg {
+    @apply bg-mesh-pattern;
+  }
+
+  .input-glow {
+    @apply focus:ring-2 focus:ring-cyan-400/50 focus:border-cyan-400/50 transition-all;
+  }
+} */
+
+
+
+
+
+
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-500 text-gray-100 antialiased;
+    font-family: 'Inter', sans-serif;
+    background-image: url('/dark-bg.jpeg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(5,5,5,0.95) 0%, rgba(10,15,31,0.95) 100%);
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-300/50;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary-500/30 rounded-full hover:bg-primary-500/50 transition-colors;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+    box-shadow: 0 8px 32px 0 rgba(0, 255, 255, 0.1);
+  }
+
+  .neon-glow {
+    @apply relative;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+  }
+
+  .neon-glow:hover {
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.6);
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-cyan-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent;
+    background-size: 200% auto;
+    animation: gradient 4s linear infinite;
+  }
+
+  .input-glow {
+    @apply focus:ring-2 focus:ring-cyan-400/50 focus:border-cyan-400/50 transition-all;
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyfloat {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  25% {
+    transform: translateY(-20px) translateX(10px);
+  }
+  50% {
+    transform: translateY(10px) translateX(-10px);
+  }
+  75% {
+    transform: translateY(-10px) translateX(-20px);
+  }
+}
+
+/* Particle Animation */
+/* .particle {
+  position: fixed;
+  pointer-events: none;
+  opacity: 0.3;
+  transition: transform 0.1s ease-out;
+} */ 
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-500 text-gray-100 antialiased;
+    font-family: 'Inter', sans-serif;
+    background-image: url('/dark-bg.jpeg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(5,5,5,0.92) 0%, rgba(10,15,31,0.92) 100%);
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-1.5;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-300/50;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary-500/40 rounded-full hover:bg-primary-500/60 transition-colors;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-xl;
+    box-shadow: 0 4px 20px 0 rgba(0, 255, 255, 0.1);
+  }
+
+  .neon-glow {
+    @apply relative;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  }
+
+  .neon-glow:hover {
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-cyan-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent;
+    background-size: 200% auto;
+  }
+
+  .input-glow {
+    @apply focus:ring-2 focus:ring-cyan-400/50 focus:border-cyan-400/50 transition-all;
+  }
+}
+
+/* Text animation */
+.animated-text {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+.delay-4 { animation-delay: 0.8s; }
